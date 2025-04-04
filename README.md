@@ -5,11 +5,11 @@ This is a simple memory card game built using the Raylib library. The game consi
 
 # Features
 
-Simple and intuitive gameplay
-4x4 grid of cards with different colors
-Timer to track how fast you can match all pairs
-High score saving and loading
-Multiple game screens: Logo, Title, Tutorial, Gameplay, Ending
+Simple and intuitive gameplay.
+4x4 grid of cards with different colors.
+Timer to track how fast you can match all pairs.
+High score saving and loading.
+Multiple game screens: Logo, Title, Tutorial, Gameplay, Ending.
 
 
 # Usage
