@@ -17,7 +17,7 @@ typedef struct {   //Structure to represent a memory card
 //Enumertaion for different game screens
 typedef enum GameScreen {LOGO =0, TITLE,TUTORIAL, GAMEPLAY, ENDING , CONFIRM_RESTART} GameScreen; 
 
-// Function to shuffle the cards randomly using a basic shuffling algorithm
+// Function to shuffle the cards randomly using a basic shuffling algorithm (fisher-yates)
 void ShuffleCards(Card* cards, int size){
     for (int i=0; size && i < size - 1; i++){
         int j= i + rand() / (RAND_MAX / (size - i) + 1); //Generate a random index
